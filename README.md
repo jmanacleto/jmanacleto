@@ -1,5 +1,3 @@
-> *English README for recruiters & ATS — Engenheiro de Dados & IA (dados prontos para IA).*
-
 # João Miguel Anacleto
 
 **Data & AI Engineer | Lakehouse (Iceberg), Spark, Airflow, Python & RAG — data ready for AI**
