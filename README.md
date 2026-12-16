@@ -37,9 +37,9 @@ Currently validating **Elmo Labs**, a multi-tenant WhatsApp AI SaaS for healthca
 | [**lakehouse-mini**](https://github.com/jmanacleto/lakehouse-mini) | Local Bronze → Silver → Gold Lakehouse pipeline with synthetic orders, ACID `MERGE` upserts, and time travel. | `PySpark` · `Delta Lake` · `Python` |
 | [**clinic-ai-platform**](https://github.com/jmanacleto/clinic-ai-platform) | Architecture case study & ADRs for a multi-tenant WhatsApp AI assistant for clinics (Elmo Labs). | `FastAPI` · `Qdrant` · `PostgreSQL` · `Docker` |
 | [**rag-document-qa**](https://github.com/jmanacleto/rag-document-qa) | Document Q&A service with vector search in Qdrant and source-grounded citations via FastAPI. | `Python` · `FastAPI` · `Qdrant` · `LangChain` |
-| [**sistema_recomendacao**](https://github.com/jmanacleto/sistema_recomendacao) | Content-based recommendation API (TF-IDF + cosine similarity) containerized with Docker. | `Python` · `FastAPI` · `scikit-learn` · `Docker` |
-| [**Pipeline_DataIntegration_Postgres**](https://github.com/jmanacleto/Pipeline_DataIntegration_Postgres) | ETL script integrating CSV and DBF files with cleaning and batch loading into PostgreSQL. | `Python` · `Pandas` · `PostgreSQL` |
-| [**Elasticidade_project**](https://github.com/jmanacleto/Elasticidade_project) | Exploratory analysis of price elasticity and market share across regions and periods. | `Python` · `Pandas` · `Seaborn` |
+| [**content-based-recommender-api**](https://github.com/jmanacleto/content-based-recommender-api) | Content-based recommendation API (TF-IDF + cosine similarity) containerized with Docker. | `Python` · `FastAPI` · `scikit-learn` · `Docker` |
+| [**dbf-csv-postgres-etl**](https://github.com/jmanacleto/dbf-csv-postgres-etl) | ETL script integrating CSV and DBF files with cleaning and batch loading into PostgreSQL. | `Python` · `Pandas` · `PostgreSQL` |
+| [**price-elasticity-eda**](https://github.com/jmanacleto/price-elasticity-eda) | Exploratory analysis of price elasticity and market share across regions and periods. | `Python` · `Pandas` · `Seaborn` |
 
 ---
 
